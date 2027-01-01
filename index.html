@@ -1,11 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
 <meta charset="utf-8">
 <script>document.documentElement.classList.add("js","intro")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>THE PILOTI — Interior Design &amp; Build, Seoul · Gwangju</title>
-<meta name="description" content="THE PILOTI plans, designs and builds interiors for homes, salons, cafés, restaurants, shops and clinics in Seoul and Gwangju.">
+<title>THE PILOTI | 서울·광주 인테리어 디자인·시공</title>
+<meta name="description" content="주거 공간, 미용실, 카페, 식당, 매장, 병원까지. 기획부터 디자인, 시공까지 한 팀이 끝까지 맡는 인테리어 스튜디오 THE PILOTI입니다. 서울·광주 상담 가능.">
+<link rel="canonical" href="https://www.thepiloti.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="THE PILOTI">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="THE PILOTI | 서울·광주 인테리어 디자인·시공">
+<meta property="og:description" content="주거 공간, 미용실, 카페, 식당, 매장, 병원까지. 기획부터 디자인, 시공까지 한 팀이 끝까지 맡는 인테리어 스튜디오 THE PILOTI입니다. 서울·광주 상담 가능.">
+<meta property="og:url" content="https://www.thepiloti.com/">
+<meta property="og:image" content="https://www.thepiloti.com/images/yeomchang-apartment/01.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="THE PILOTI | 서울·광주 인테리어 디자인·시공">
+<meta name="twitter:description" content="주거 공간, 미용실, 카페, 식당, 매장, 병원까지. 기획부터 디자인, 시공까지 한 팀이 끝까지 맡는 인테리어 스튜디오 THE PILOTI입니다. 서울·광주 상담 가능.">
+<meta name="twitter:image" content="https://www.thepiloti.com/images/yeomchang-apartment/01.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"GeneralContractor","name":"THE PILOTI","url":"https://www.thepiloti.com/","image":"https://www.thepiloti.com/images/yeomchang-apartment/01.jpg","description":"주거 공간, 미용실, 카페, 식당, 매장, 병원 인테리어를 기획하고 디자인하고 시공하는 스튜디오. 서울과 광주에서 상담하고 시공합니다.","telephone":"+82-507-1305-0516","email":"thepiloti@naver.com","address":{"@type":"PostalAddress","streetAddress":"부남길15번길 15 1층","addressLocality":"북구","addressRegion":"광주","addressCountry":"KR"},"areaServed":[{"@type":"City","name":"서울"},{"@type":"City","name":"광주"}],"sameAs":["https://pf.kakao.com/_QUHxdn"]}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='153 86 206 210'%3E%3Cpath d='M179.5 149V291M208.5 149V291M238.5 149V291M267.5 291V129A32.75 32.75 0 0 1 333 129V291' fill='none' stroke='%23000' stroke-width='14'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -424,6 +437,61 @@ textarea.inp{resize:vertical;min-height:74px;line-height:1.45}
   *,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important;animation:none!important}
 }
 .ft-word .s{stroke-linecap:butt;stroke-linejoin:miter}
+/* ---------- inquiry form: consent, status, done ---------- */
+.builder .lbl em,.builder legend em{font-style:normal;color:#8f8f8f}
+.chk{position:relative;display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-size:13px;line-height:1.55}
+.chk input{position:absolute;opacity:0;width:1px;height:1px}
+.chk .box{flex:none;width:17px;height:17px;margin-top:2px;border:1px solid var(--rule);transition:background-color .2s,border-color .2s}
+.chk input:checked+.box{background:#f2f2f2 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17'%3E%3Cpath d='M4 8.8l3 3 6-6.6' fill='none' stroke='%23111' stroke-width='1.6'/%3E%3C/svg%3E") center/contain no-repeat;border-color:#f2f2f2}
+.chk input:focus-visible+.box{outline:1px solid #fff;outline-offset:2px}
+.chk em{font-style:normal;color:var(--mute)}
+.chk .ul{white-space:nowrap;background-size:100% 1px}
+.builder .field.consent{padding-bottom:6px}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none}
+.f-err{font-size:13px;color:#ff9c8f;margin-top:12px;line-height:1.5}
+.f-err[hidden]{display:none}
+.btn-solid.plain{padding-left:22px;padding-right:22px}
+.btn.kk{padding-left:11px}
+.btn[disabled]{opacity:.55;pointer-events:none}
+.alt-send{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px;padding-top:18px;border-top:1px solid var(--rule);font-size:13px;color:var(--mute)}
+.alt-send>span{flex:1 1 100%}
+.pv{margin-top:16px}
+.pv summary{cursor:pointer;font-size:12px;color:var(--mute);list-style:none}
+.pv summary::-webkit-details-marker{display:none}
+.pv summary::after{content:" +"}
+.pv[open] summary::after{content:" \2212"}
+.pv .preview{margin-top:10px}
+.f-done{display:none;padding:26px 0 8px;border-top:1px solid var(--rule)}
+.f-done strong{display:block;font-size:clamp(22px,2.6vw,32px);font-weight:400;letter-spacing:-.03em;line-height:1.3}
+.f-done p{color:#cfcfcf;margin-top:12px;max-width:32em}
+.builder.sent>:not(.f-done){display:none}
+.builder.sent .f-done{display:block}
+.ft-biz{font-size:12px;color:var(--mute);padding:0 0 22px;line-height:1.7}
+.ft-biz a{color:#f2f2f2}
+
+/* ---------- quick-contact bar (phones) ---------- */
+.mbar{display:none}
+@media (max-width:760px){
+  .mbar{display:grid;grid-template-columns:1fr 1.15fr 1.25fr;position:fixed;left:0;right:0;bottom:0;z-index:95;background:#0c0c0c;color:#f2f2f2;border-top:1px solid rgba(255,255,255,.16);padding-bottom:env(safe-area-inset-bottom);transition:transform .35s var(--eo)}
+  .mbar.off{transform:translateY(100%)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;height:54px;font-size:14px;letter-spacing:-.01em}
+  .mbar a+a{border-left:1px solid rgba(255,255,255,.16)}
+  .mbar svg{width:17px;height:17px}
+  .mbar .k-dot svg{width:11px;height:11px}
+  .mbar .go{background:#f2f2f2;color:#111}
+  .fab{display:none}
+  .contact{padding-bottom:calc(54px + env(safe-area-inset-bottom))}
+  .toast{bottom:calc(54px + env(safe-area-inset-bottom) + 14px)}
+  .toast:not(.show){transform:translate(-50%,calc(100% + 160px))}
+}
+.filters a{color:var(--mute);transition:color .25s}
+.filters a:hover,.filters a[aria-current]{color:var(--ink)}
+.filters a[aria-current]{background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat}
+.aw-head .sec-title.ko{font-size:clamp(44px,7.4vw,124px);letter-spacing:-.055em;line-height:1.04;margin-left:-.03em}
+.aw-lede.ko{font-size:clamp(16px,1.4vw,20px);line-height:1.6;max-width:36em}
+.ssr{display:none}
+html:not(.js) .ssr{display:block;padding:var(--pad)}
+html:not(.js) .ssr li{margin:0 0 14px}
 </style>
 </head>
 <body data-page="home">
@@ -431,6 +499,7 @@ textarea.inp{resize:vertical;min-height:74px;line-height:1.45}
   <symbol id="lg-mark" viewBox="172 89 168 206"><path fill="none" stroke="currentColor" stroke-width="7.4" d="M179.5 291V149M208.5 291V149M238.5 291V149M267.5 291V129A32.75 32.75 0 0 1 333 129V291"/></symbol>
   <symbol id="lg-word" viewBox="-2 343 516 77"><path fill="none" stroke="currentColor" style="stroke-width:var(--ww,3.4)" d="M0 348.5H51M25.5 347V416M65.5 347V416M114.5 347V416M64 381.5H116M137.5 347V416M136 348.5H183M136 381.5H178M136 414.5H183M227.5 347V416M226 348.5H254A19.5 19.5 0 0 1 254 387.5H226M291.5 347V416M315.5 347V416M314 414.5H357M432.5 381.5A32 34 0 1 1 368.5 381.5A32 34 0 1 1 432.5 381.5M444 348.5H495M469.5 347V416M510.5 347V416"/></symbol>
   <symbol id="i-kakao" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3.6c-5.25 0-9.5 3.33-9.5 7.44 0 2.6 1.7 4.88 4.27 6.2l-.9 3.27c-.08.3.25.53.5.36l3.92-2.58c.56.08 1.13.12 1.71.12 5.25 0 9.5-3.33 9.5-7.43S17.25 3.6 12 3.6z"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M6.6 3.5h3l1.3 4-2 1.3a12 12 0 0 0 6.3 6.3l1.3-2 4 1.3v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></symbol>
 </svg>
 
 <!-- Intro: black stage. The logo draws itself, then the page turns white. -->
@@ -472,7 +541,7 @@ textarea.inp{resize:vertical;min-height:74px;line-height:1.45}
     <h2 class="sec-title" id="work-h">Selected Work</h2>
     <a class="w-all ul" href="work.html">All projects<sup id="w-all-n"></sup> →</a>
   </div>
-  <div class="w-view" id="w-view" tabindex="0" role="region" aria-label="Selected projects — scroll sideways"><div class="w-track" id="track"></div></div>
+  <div class="w-view" id="w-view" tabindex="0" role="region" aria-label="Selected projects — scroll sideways"><div class="w-track" id="track"><div class="ssr"><ul><li><a href="work.html#yeomchang-apartment">염창동 아파트</a> — Apartment · Yeomchang-dong, Seoul · 2026. A Seoul apartment in warm whites, with sunlit rooms and a calm, built-in kitchen</li><li><a href="work.html#urban-brook">어반브룩</a> — Small wedding venue · Imam-dong, Gwangju · 2024. Arched windows, timber trusses and greenery for small weddings</li><li><a href="work.html#early-dawn">Early Dawn</a> — Select shop · Gwangsan-gu, Gwangju · 2023. Steel frames, concrete and moss for a contemporary select shop</li><li><a href="work.html#bagel-bazel">베이즐베이글</a> — Bagel café · Dong-gu, Gwangju · 2023. Green banquettes, dark timber windows and old plaster for a bagel café</li><li><a href="work.html#dear-hair">디어헤어살롱</a> — Hair salon · Nam-gu, Gwangju · 2023. Light frames floating over a pale salon, with niches of warm light along the walls</li><li><a href="work.html#dream-clinic">드림마취통증의학과</a> — Clinic · 2023. A red-brick clinic building with calm, plaster-white rooms inside</li><li><a href="work.html#gokseong-house">곡성 주택</a> — House · Gokseong · 2022. A single-storey house below the hills of Gokseong, refitted in timber and soft white</li><li><a href="work.html#teresa">Teresa</a> — Bar · Dongmyeong-dong, Gwangju · 2022. Dark timber, a coffered ceiling and pools of lamplight for a bar in Dongmyeong-dong</li></ul></div></div></div>
   <div class="w-foot"><div class="w-arr"><button type="button" id="w-prev" aria-label="Previous projects">←</button><button type="button" id="w-next" aria-label="Next projects">→</button></div><span id="w-count" aria-hidden="true"></span><div class="w-bar" aria-hidden="true"><i id="w-prog"></i></div></div>
 </section>
 
@@ -542,7 +611,7 @@ textarea.inp{resize:vertical;min-height:74px;line-height:1.45}
 <section class="contact" id="contact" aria-labelledby="contact-h">
   <div class="ct-head">
     <h2 id="contact-h">공간 이야기를<br>들려주세요.</h2>
-    <p>몇 가지만 골라 주시면 상담 메시지를 대신 써 드려요. 보내기를 누르면 메시지가 복사되니, 카카오톡 채팅창에 그대로 붙여 넣으시면 돼요.</p>
+    <p>공간과 연락처를 남겨 주시면 확인 후 연락드려요. 공간 사진이 있다면 카카오톡으로 보내 주셔도 좋아요.</p>
   </div>
   <div class="ct-body">
     <aside class="info" aria-label="연락처">
@@ -598,21 +667,36 @@ textarea.inp{resize:vertical;min-height:74px;line-height:1.45}
         <textarea class="inp" id="f-note" name="note" rows="3" placeholder="원하는 분위기, 지금 불편한 점, 참고 이미지 등을 적어 주세요"></textarea>
       </div>
       <div class="field">
-        <span class="lbl">연락처</span>
+        <span class="lbl">연락처 <em>(필수)</em></span>
         <div class="two">
-          <div class="sub"><label class="lbl" for="f-name">성함</label><input class="inp" id="f-name" name="name" type="text" autocomplete="name"></div>
-          <div class="sub"><label class="lbl" for="f-tel">휴대폰 번호</label><input class="inp" id="f-tel" name="tel" type="tel" autocomplete="tel" placeholder="010-0000-0000"></div>
+          <div class="sub"><label class="lbl" for="f-name">성함</label><input class="inp" id="f-name" name="name" type="text" autocomplete="name" required aria-required="true"></div>
+          <div class="sub"><label class="lbl" for="f-tel">휴대폰 번호</label><input class="inp" id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" required aria-required="true"></div>
         </div>
       </div>
-      <div class="preview-wrap">
-        <span class="lbl">메시지 미리보기</span>
-        <pre class="preview" id="f-preview" aria-live="polite"></pre>
+      <div class="field consent">
+        <label class="chk"><input type="checkbox" id="f-consent" name="consent" required aria-required="true"><span class="box" aria-hidden="true"></span><span>개인정보 수집·이용에 동의합니다 <em>(필수)</em> <a class="ul" href="privacy.html" target="_blank" rel="noopener">자세히 보기</a></span></label>
+        <p class="hint">성함과 연락처는 상담 안내에만 쓰고, 문의 접수일로부터 1년 뒤 파기해요.</p>
       </div>
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="actions">
-        <a class="btn btn-solid" data-kakao="copy" href="#contact"><span class="k-dot"><svg aria-hidden="true"><use href="#i-kakao"/></svg></span>카카오톡으로 보내기</a>
+        <button type="submit" class="btn btn-solid plain" id="f-send">문의 접수하기</button>
+      </div>
+      <p class="f-err" id="f-err" role="alert" hidden></p>
+      <div class="alt-send">
+        <span>사진과 함께 카카오톡으로 보내고 싶다면</span>
+        <a class="btn kk" data-kakao="copy" href="#contact"><span class="k-dot"><svg aria-hidden="true"><use href="#i-kakao"/></svg></span>카카오톡으로 보내기</a>
         <button type="button" class="btn" id="f-copy">메시지 복사</button>
       </div>
-      <p class="hint">보내기를 누르면 메시지가 복사되고 카카오톡 채널이 열려요. 채팅창에 붙여 넣어 보내 주시면 그곳에서 답해 드릴게요.</p>
+      <details class="pv"><summary>보낼 내용 미리보기</summary><pre class="preview" id="f-preview" aria-live="polite"></pre></details>
+      <p class="hint">카카오톡으로 보내기를 누르면 메시지가 복사되고 채널이 열려요. 채팅창에 붙여 넣어 보내 주세요.</p>
+      <div class="f-done" id="f-done" tabindex="-1">
+        <strong>문의가 접수됐어요.</strong>
+        <p>확인 후 남겨 주신 연락처로 연락드릴게요. 공간 사진이 있다면 카카오톡으로 보내 주시면 더 정확하게 안내해 드릴 수 있어요.</p>
+        <div class="actions">
+          <a class="btn btn-solid" data-kakao href="#contact"><span class="k-dot"><svg aria-hidden="true"><use href="#i-kakao"/></svg></span>카카오톡으로 사진 보내기</a>
+          <button type="button" class="btn" id="f-again">새 문의 작성</button>
+        </div>
+      </div>
     </form>
   </div>
   <footer class="ft">
@@ -622,9 +706,17 @@ textarea.inp{resize:vertical;min-height:74px;line-height:1.45}
     <div class="ft-row">
       <span>© 2026 THE PILOTI</span><span>Interior design &amp; build</span><span>Seoul · Gwangju</span><a href="tel:050713050516">Tel. 0507-1305-0516</a><a href="mailto:thepiloti@naver.com">thepiloti@naver.com</a><a class="ul" href="#top">Back to top ↑</a>
     </div>
+    <p class="ft-biz"><a class="ul" href="residential.html">주거 인테리어</a> · <a class="ul" href="hair-salon.html">미용실 인테리어</a> · <a class="ul" href="cafe-restaurant.html">카페·식당 인테리어</a> · <a class="ul" href="retail.html">매장·상업공간 인테리어</a></p>
+    <p class="ft-biz">THE PILOTI · 대표 윤형구 · 광주 북구 부남길15번길 15 1층 · <a class="ul" href="privacy.html">개인정보처리방침</a></p>
   </footer>
 </section>
 </main>
+
+<nav class="mbar" id="mbar" aria-label="빠른 상담">
+  <a href="tel:050713050516"><svg aria-hidden="true"><use href="#i-tel"/></svg>전화</a>
+  <a data-kakao href="#contact"><span class="k-dot"><svg aria-hidden="true"><use href="#i-kakao"/></svg></span>카카오톡</a>
+  <a class="go" href="#contact">견적 문의</a>
+</nav>
 
 <a class="fab" id="fab" data-kakao href="#contact" aria-label="카카오톡 상담"><span class="k-dot"><svg aria-hidden="true"><use href="#i-kakao"/></svg></span>카카오톡 상담</a>
 
@@ -1101,10 +1193,47 @@ function buildMessage(){
   return lines.join('\n');
 }
 function updateForm(){ preview.textContent = buildMessage(); const a = parseFloat($('#f-area').value); m2.textContent = a > 0 ? `약 ${(a * PYEONG).toFixed(1)}㎡` : '약 0㎡'; }
+/* Inquiry goes to the studio's inbox through FormSubmit (no account needed).
+   Swap FORM_ENDPOINT to move to another service later. */
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/thepiloti@naver.com';
 if (form) {
-  form.addEventListener('input', updateForm); form.addEventListener('change', updateForm); form.addEventListener('submit', e => e.preventDefault());
+  const errEl = $('#f-err'), sendBtn = $('#f-send'), doneEl = $('#f-done');
+  const showErr = m => { errEl.textContent = m; errEl.hidden = !m; };
+  form.addEventListener('input', updateForm); form.addEventListener('change', updateForm);
+  form.addEventListener('change', () => showErr(''));
   updateForm();
   $('#f-copy').addEventListener('click', () => copyText(buildMessage(), '메시지를 복사했어요.'));
+  $('#f-again').addEventListener('click', () => { form.reset(); updateForm(); showErr(''); form.classList.remove('sent'); $('#f-name').focus(); });
+  form.addEventListener('submit', async e => {
+    e.preventDefault(); showErr('');
+    const fd = new FormData(form), val = k => (fd.get(k) || '').toString().trim();
+    if (val('_honey')) return; // bots fill hidden fields
+    const name = val('name'), digits = val('tel').replace(/\D/g, '');
+    if (!name) { showErr('성함을 입력해 주세요.'); $('#f-name').focus(); return; }
+    if (digits.length < 9 || digits.length > 12) { showErr('휴대폰 번호를 확인해 주세요. 예: 010-0000-0000'); $('#f-tel').focus(); return; }
+    if (!fd.get('consent')) { showErr('개인정보 수집·이용에 동의해 주세요.'); $('#f-consent').focus(); return; }
+    const a = parseFloat(val('area'));
+    const data = {
+      _subject: `[THE PILOTI 홈페이지 문의] ${name} ${val('tel')}`,
+      _template: 'table', _captcha: 'false', _honey: '',
+      '성함': name, '연락처': val('tel'),
+      '공간': val('type'), '공사 범위': fd.getAll('scope').join(', '),
+      '면적': a > 0 ? `${a}평 (약 ${(a * PYEONG).toFixed(1)}㎡)` : '',
+      '지역': val('region'), '공사 시기': val('when'), '예산': val('budget'),
+      '요청 사항': val('note'), '접수 페이지': location.href
+    };
+    const label = sendBtn.textContent; sendBtn.disabled = true; sendBtn.textContent = '보내는 중…';
+    try {
+      const r = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || !(j.success === true || j.success === 'true')) throw new Error(j.message || r.status);
+      logEvent('form_submit');
+      form.classList.add('sent'); doneEl.focus({ preventScroll: true });
+      doneEl.scrollIntoView({ block: 'center', behavior: RM ? 'auto' : 'smooth' });
+    } catch (_) {
+      showErr('접수가 잘 안 됐어요. 잠시 뒤 다시 시도하시거나, 전화(0507-1305-0516) 또는 카카오톡으로 문의해 주세요.');
+    } finally { sendBtn.disabled = false; sendBtn.textContent = label; }
+  });
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-copy]'); if (b) copyText(b.dataset.copy, `복사했어요 · ${b.dataset.copy}`); });
 
@@ -1135,6 +1264,26 @@ function onScroll(){
 }
 new IntersectionObserver(es => { inContact = es[0].isIntersecting; onScroll(); }, { threshold: .08 }).observe(contact);
 addEventListener('scroll', onScroll, { passive: true }); onScroll();
+/* =========================================================
+   CONVERSION HOOKS & QUICK-CONTACT BAR
+   logEvent() pushes to window.dataLayer and calls window.pilotiTrack(name)
+   if it exists, so an analytics / Naver ad conversion snippet can plug in later.
+   ========================================================= */
+function logEvent(name){
+  try { (window.dataLayer = window.dataLayer || []).push({ event: name }); if (typeof window.pilotiTrack === 'function') window.pilotiTrack(name); } catch (_) {}
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('a'); if (!a) return;
+  const h = a.getAttribute('href') || '';
+  if (a.hasAttribute('data-kakao')) logEvent('kakao_click');
+  else if (h.startsWith('tel:')) logEvent('tel_click');
+});
+const mbar = $('#mbar');
+if (mbar) {
+  document.addEventListener('focusin', e => { if (e.target.matches('input,textarea,select')) mbar.classList.add('off'); });
+  document.addEventListener('focusout', () => mbar.classList.remove('off'));
+}
+
 })();
 
 </script>

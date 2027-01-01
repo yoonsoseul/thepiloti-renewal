@@ -1,11 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
 <meta charset="utf-8">
 <script>document.documentElement.classList.add("js","lit")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>All Work — THE PILOTI, Interior Design &amp; Build</title>
-<meta name="description" content="Every THE PILOTI project: homes, salons, cafés, restaurants, shops and clinics in Seoul and Gwangju.">
+<title>전체 작업 | THE PILOTI 인테리어 포트폴리오</title>
+<meta name="description" content="주거 공간, 미용실, 카페, 식당, 매장, 병원 등 THE PILOTI가 서울과 광주에서 진행한 인테리어 작업 27건을 한눈에 볼 수 있어요.">
+<link rel="canonical" href="https://www.thepiloti.com/work.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="THE PILOTI">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="전체 작업 | THE PILOTI 인테리어 포트폴리오">
+<meta property="og:description" content="주거 공간, 미용실, 카페, 식당, 매장, 병원 등 THE PILOTI가 서울과 광주에서 진행한 인테리어 작업 27건을 한눈에 볼 수 있어요.">
+<meta property="og:url" content="https://www.thepiloti.com/work.html">
+<meta property="og:image" content="https://www.thepiloti.com/images/yeomchang-apartment/01.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="전체 작업 | THE PILOTI 인테리어 포트폴리오">
+<meta name="twitter:description" content="주거 공간, 미용실, 카페, 식당, 매장, 병원 등 THE PILOTI가 서울과 광주에서 진행한 인테리어 작업 27건을 한눈에 볼 수 있어요.">
+<meta name="twitter:image" content="https://www.thepiloti.com/images/yeomchang-apartment/01.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='153 86 206 210'%3E%3Cpath d='M179.5 149V291M208.5 149V291M238.5 149V291M267.5 291V129A32.75 32.75 0 0 1 333 129V291' fill='none' stroke='%23000' stroke-width='14'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -424,6 +436,61 @@ textarea.inp{resize:vertical;min-height:74px;line-height:1.45}
   *,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important;animation:none!important}
 }
 .ft-word .s{stroke-linecap:butt;stroke-linejoin:miter}
+/* ---------- inquiry form: consent, status, done ---------- */
+.builder .lbl em,.builder legend em{font-style:normal;color:#8f8f8f}
+.chk{position:relative;display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-size:13px;line-height:1.55}
+.chk input{position:absolute;opacity:0;width:1px;height:1px}
+.chk .box{flex:none;width:17px;height:17px;margin-top:2px;border:1px solid var(--rule);transition:background-color .2s,border-color .2s}
+.chk input:checked+.box{background:#f2f2f2 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17'%3E%3Cpath d='M4 8.8l3 3 6-6.6' fill='none' stroke='%23111' stroke-width='1.6'/%3E%3C/svg%3E") center/contain no-repeat;border-color:#f2f2f2}
+.chk input:focus-visible+.box{outline:1px solid #fff;outline-offset:2px}
+.chk em{font-style:normal;color:var(--mute)}
+.chk .ul{white-space:nowrap;background-size:100% 1px}
+.builder .field.consent{padding-bottom:6px}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none}
+.f-err{font-size:13px;color:#ff9c8f;margin-top:12px;line-height:1.5}
+.f-err[hidden]{display:none}
+.btn-solid.plain{padding-left:22px;padding-right:22px}
+.btn.kk{padding-left:11px}
+.btn[disabled]{opacity:.55;pointer-events:none}
+.alt-send{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px;padding-top:18px;border-top:1px solid var(--rule);font-size:13px;color:var(--mute)}
+.alt-send>span{flex:1 1 100%}
+.pv{margin-top:16px}
+.pv summary{cursor:pointer;font-size:12px;color:var(--mute);list-style:none}
+.pv summary::-webkit-details-marker{display:none}
+.pv summary::after{content:" +"}
+.pv[open] summary::after{content:" \2212"}
+.pv .preview{margin-top:10px}
+.f-done{display:none;padding:26px 0 8px;border-top:1px solid var(--rule)}
+.f-done strong{display:block;font-size:clamp(22px,2.6vw,32px);font-weight:400;letter-spacing:-.03em;line-height:1.3}
+.f-done p{color:#cfcfcf;margin-top:12px;max-width:32em}
+.builder.sent>:not(.f-done){display:none}
+.builder.sent .f-done{display:block}
+.ft-biz{font-size:12px;color:var(--mute);padding:0 0 22px;line-height:1.7}
+.ft-biz a{color:#f2f2f2}
+
+/* ---------- quick-contact bar (phones) ---------- */
+.mbar{display:none}
+@media (max-width:760px){
+  .mbar{display:grid;grid-template-columns:1fr 1.15fr 1.25fr;position:fixed;left:0;right:0;bottom:0;z-index:95;background:#0c0c0c;color:#f2f2f2;border-top:1px solid rgba(255,255,255,.16);padding-bottom:env(safe-area-inset-bottom);transition:transform .35s var(--eo)}
+  .mbar.off{transform:translateY(100%)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;height:54px;font-size:14px;letter-spacing:-.01em}
+  .mbar a+a{border-left:1px solid rgba(255,255,255,.16)}
+  .mbar svg{width:17px;height:17px}
+  .mbar .k-dot svg{width:11px;height:11px}
+  .mbar .go{background:#f2f2f2;color:#111}
+  .fab{display:none}
+  .contact{padding-bottom:calc(54px + env(safe-area-inset-bottom))}
+  .toast{bottom:calc(54px + env(safe-area-inset-bottom) + 14px)}
+  .toast:not(.show){transform:translate(-50%,calc(100% + 160px))}
+}
+.filters a{color:var(--mute);transition:color .25s}
+.filters a:hover,.filters a[aria-current]{color:var(--ink)}
+.filters a[aria-current]{background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat}
+.aw-head .sec-title.ko{font-size:clamp(44px,7.4vw,124px);letter-spacing:-.055em;line-height:1.04;margin-left:-.03em}
+.aw-lede.ko{font-size:clamp(16px,1.4vw,20px);line-height:1.6;max-width:36em}
+.ssr{display:none}
+html:not(.js) .ssr{display:block;padding:var(--pad)}
+html:not(.js) .ssr li{margin:0 0 14px}
 </style>
 </head>
 <body data-page="work">
@@ -431,6 +498,7 @@ textarea.inp{resize:vertical;min-height:74px;line-height:1.45}
   <symbol id="lg-mark" viewBox="172 89 168 206"><path fill="none" stroke="currentColor" stroke-width="7.4" d="M179.5 291V149M208.5 291V149M238.5 291V149M267.5 291V129A32.75 32.75 0 0 1 333 129V291"/></symbol>
   <symbol id="lg-word" viewBox="-2 343 516 77"><path fill="none" stroke="currentColor" style="stroke-width:var(--ww,3.4)" d="M0 348.5H51M25.5 347V416M65.5 347V416M114.5 347V416M64 381.5H116M137.5 347V416M136 348.5H183M136 381.5H178M136 414.5H183M227.5 347V416M226 348.5H254A19.5 19.5 0 0 1 254 387.5H226M291.5 347V416M315.5 347V416M314 414.5H357M432.5 381.5A32 34 0 1 1 368.5 381.5A32 34 0 1 1 432.5 381.5M444 348.5H495M469.5 347V416M510.5 347V416"/></symbol>
   <symbol id="i-kakao" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3.6c-5.25 0-9.5 3.33-9.5 7.44 0 2.6 1.7 4.88 4.27 6.2l-.9 3.27c-.08.3.25.53.5.36l3.92-2.58c.56.08 1.13.12 1.71.12 5.25 0 9.5-3.33 9.5-7.43S17.25 3.6 12 3.6z"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M6.6 3.5h3l1.3 4-2 1.3a12 12 0 0 0 6.3 6.3l1.3-2 4 1.3v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></symbol>
 </svg>
 
 <header class="hdr" id="hdr">
@@ -449,21 +517,103 @@ textarea.inp{resize:vertical;min-height:74px;line-height:1.45}
   <div class="aw-head">
     <a class="aw-back ul" href="index.html">← THE PILOTI</a>
     <h1 class="sec-title">All Work<sup id="aw-n"></sup></h1>
-    <p class="aw-lede" id="aw-lede"></p>
+    <p class="aw-lede" id="aw-lede">Homes, salons, cafés, restaurants, shops and clinics across Seoul and Gwangju, 2021–2026. Newest first.</p>
     <div class="filters" id="filters" role="group" aria-label="Filter projects by field"></div>
   </div>
-  <div id="aw-list"></div>
+  <div id="aw-list"><div class="ssr"><ul><li><a href="#yeomchang-apartment">염창동 아파트</a> — Apartment · Yeomchang-dong, Seoul · 2026. A Seoul apartment in warm whites, with sunlit rooms and a calm, built-in kitchen</li><li><a href="#koinu">Koinu Puppy School</a> — Puppy kindergarten · Munheung-dong, Gwangju · 2024. Walnut panelling, school-house lamps and low steps for a puppy kindergarten</li><li><a href="#urban-brook">어반브룩</a> — Small wedding venue · Imam-dong, Gwangju · 2024. Arched windows, timber trusses and greenery for small weddings</li><li><a href="#sodam-maru">소담마루</a> — Side-dish shop · Suwan-dong, Gwangju · 2024. Brick shelving and a sculpted timber ceiling for a premium side-dish shop</li><li><a href="#masterz">Masterz</a> — Car tinting shop · Yuchon-dong, Gwangju · 2024. A tinting shop in concrete grey, lit low and opened wide with folding glass doors</li><li><a href="#bonito">Bonito Aesthetic</a> — Aesthetic salon · Chipyeong-dong, Gwangju · 2024. Soft curves and black joinery for a quiet aesthetic salon</li><li><a href="#sindae-apartment">신대중흥 아파트</a> — Apartment · Sindae, Suncheon · 2024. An apartment kept pale and uncluttered, with an island kitchen at its centre</li><li><a href="#early-dawn">Early Dawn</a> — Select shop · Gwangsan-gu, Gwangju · 2023. Steel frames, concrete and moss for a contemporary select shop</li><li><a href="#bagel-bazel">베이즐베이글</a> — Bagel café · Dong-gu, Gwangju · 2023. Green banquettes, dark timber windows and old plaster for a bagel café</li><li><a href="#yookjihyang">육지향</a> — Restaurant · Ungcheon, Yeosu · 2023. Red brick, leather banquettes and warm sconces for a dry-aged pork restaurant</li><li><a href="#dear-hair">디어헤어살롱</a> — Hair salon · Nam-gu, Gwangju · 2023. Light frames floating over a pale salon, with niches of warm light along the walls</li><li><a href="#hwajeong-salon">화정동 미용실</a> — Hair salon · Hwajeong-dong, Gwangju · 2023. A street-front salon opened up behind a wall of glass</li><li><a href="#dream-clinic">드림마취통증의학과</a> — Clinic · 2023. A red-brick clinic building with calm, plaster-white rooms inside</li><li><a href="#bitgaram-building">빛가람동 건물</a> — Building · Bitgaram-dong, Naju · 2022. A building raised on columns over a glazed, planted ground floor</li><li><a href="#gokseong-house">곡성 주택</a> — House · Gokseong · 2022. A single-storey house below the hills of Gokseong, refitted in timber and soft white</li><li><a href="#gaum-hair">Gaum Hair</a> — Hair salon · 2022. Arches cut into a bright salon, framing the shampoo room like a stage</li><li><a href="#teresa">Teresa</a> — Bar · Dongmyeong-dong, Gwangju · 2022. Dark timber, a coffered ceiling and pools of lamplight for a bar in Dongmyeong-dong</li><li><a href="#ugong">우공</a> — Restaurant · Gusicheong, Gwangju · 2022. Stainless steel and a band of burnt orange for a grill restaurant</li><li><a href="#grid-hair">Grid Hair</a> — Hair salon · Sangmu, Gwangju · 2022. Warm timber tones and a lounge-like shampoo room for Grid Hair</li><li><a href="#kitchen-kiyeon">Kitchen Kiyeon</a> — Pasta restaurant · 2022. A small pasta kitchen in cream and pale oak, with arched niches and globe lights</li><li><a href="#wetmans-hair">웻맨즈헤어</a> — Hair salon · 2022. Textured black volumes set against white walls in a long, light-filled salon</li><li><a href="#aube">Aube</a> — Hair salon · Gwangsan-gu, Gwangju · 2022. An all-white salon softened with curves, plaster and dried branches</li><li><a href="#arean-hair">Arean Hair</a> — Hair salon · 2022. Oak panelling and warm niche lighting give Arean Hair a calm, residential feel</li><li><a href="#molito">Molito</a> — Rental studio · Gwangju · 2022. A bright rental studio furnished like a home, with arches and mid-century pieces</li><li><a href="#monello">Monello</a> — Clothing store · Gwangju · 2022. A clothing store in sunlit cream, with arched alcoves and slim steel rails</li><li><a href="#essential-house">The Essential House</a> — Café &amp; wine shop · Dong-gu, Gwangju · 2022. A tiled-roof house turned into a place for coffee, brunch and natural wine</li><li><a href="#omot">OMOT</a> — Café · 2021. Walnut, cream plaster and glazed timber partitions for OMOT, a café with its own business room</li></ul></div></div>
 </main>
 
 <section class="contact" id="contact" aria-labelledby="contact-h">
-    <div class="ct-head">
-      <h2 id="contact-h">공간 이야기를<br>들려주세요.</h2>
-      <p>마음에 드는 작업이 있었다면 카카오톡으로 공간 사진 몇 장과 함께 알려 주세요. 상담 양식을 쓰면 메시지를 대신 써 드려요.</p>
-      <div class="aw-ct-btns">
-        <a class="btn btn-solid" data-kakao href="#contact"><span class="k-dot"><svg aria-hidden="true"><use href="#i-kakao"/></svg></span>카카오톡 상담</a>
-        <a class="btn" href="index.html#contact">상담 양식 쓰기 →</a>
+  <div class="ct-head">
+    <h2 id="contact-h">공간 이야기를<br>들려주세요.</h2>
+    <p>공간과 연락처를 남겨 주시면 확인 후 연락드려요. 공간 사진이 있다면 카카오톡으로 보내 주셔도 좋아요.</p>
+  </div>
+  <div class="ct-body">
+    <aside class="info" aria-label="연락처">
+      <a class="k-big" data-kakao href="#contact">
+        <span><strong>카카오톡으로 대화하기</strong><small>공간 사진을 몇 장 보내 주시면 더 정확하게 안내해 드릴게요.</small></span>
+        <span class="ar" aria-hidden="true">↗</span>
+      </a>
+      <dl>
+        <div><dt>전화</dt><dd><a href="tel:050713050516">0507-1305-0516</a></dd><button type="button" class="copy" data-copy="0507-1305-0516">복사</button></div>
+        <div><dt>이메일</dt><dd><a href="mailto:thepiloti@naver.com">thepiloti@naver.com</a></dd><button type="button" class="copy" data-copy="thepiloti@naver.com">복사</button></div>
+        <div><dt>지역</dt><dd>서울 · 광주<small>두 지역 모두 상담과 시공이 가능해요</small></dd><span></span></div>
+        <div><dt>사무실</dt><dd>광주 북구 부남길15번길 15 1층</dd><button type="button" class="copy" data-copy="광주 북구 부남길15번길 15 1층">복사</button></div>
+      </dl>
+    </aside>
+    <form class="builder" id="est" novalidate>
+      <fieldset class="field">
+        <legend>공간</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="type" value="아파트"><span>아파트</span></label>
+          <label class="opt"><input type="radio" name="type" value="주택 · 빌라"><span>주택 · 빌라</span></label>
+          <label class="opt"><input type="radio" name="type" value="카페 · 식당"><span>카페 · 식당</span></label>
+          <label class="opt"><input type="radio" name="type" value="매장 · 미용실"><span>매장 · 미용실</span></label>
+          <label class="opt"><input type="radio" name="type" value="사무실 · 병원"><span>사무실 · 병원</span></label>
+          <label class="opt"><input type="radio" name="type" value="기타"><span>기타</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="field">
+        <legend>공사 범위 <span>(여러 개 선택 가능)</span></legend>
+        <div class="opts">
+          <label class="opt"><input type="checkbox" name="scope" value="전체 리모델링"><span>전체 리모델링</span></label>
+          <label class="opt"><input type="checkbox" name="scope" value="부분 시공"><span>부분 시공</span></label>
+          <label class="opt"><input type="checkbox" name="scope" value="주방 · 욕실"><span>주방 · 욕실</span></label>
+          <label class="opt"><input type="checkbox" name="scope" value="가구 · 스타일링"><span>가구 · 스타일링</span></label>
+          <label class="opt"><input type="checkbox" name="scope" value="디자인 컨설팅"><span>디자인 컨설팅</span></label>
+        </div>
+      </fieldset>
+      <div class="field">
+        <span class="lbl">면적과 위치</span>
+        <div class="two">
+          <div class="sub"><label class="lbl" for="f-area">면적</label><div class="area"><input class="inp" id="f-area" name="area" type="number" inputmode="decimal" min="1" step="0.1" placeholder="32"><span>평</span><output id="f-m2" for="f-area">≈ 0 m²</output></div></div>
+          <div class="sub"><label class="lbl" for="f-region">지역</label><input class="inp" id="f-region" name="region" type="text" placeholder="예: 서울 마포구"></div>
+        </div>
       </div>
-    </div>
+      <div class="field">
+        <span class="lbl">일정과 예산</span>
+        <div class="two">
+          <div class="sub"><label class="lbl" for="f-when">공사 시기</label><select class="inp" id="f-when" name="when"><option value="">선택</option><option>1개월 이내</option><option>1–3개월 후</option><option>3–6개월 후</option><option>아직 미정</option></select></div>
+          <div class="sub"><label class="lbl" for="f-budget">예산</label><select class="inp" id="f-budget" name="budget"><option value="">선택</option><option>3천만 원 미만</option><option>3천만–5천만 원</option><option>5천만–1억 원</option><option>1억 원 이상</option><option>상담 후 결정</option></select></div>
+        </div>
+      </div>
+      <div class="field">
+        <label class="lbl" for="f-note">요청 사항</label>
+        <textarea class="inp" id="f-note" name="note" rows="3" placeholder="원하는 분위기, 지금 불편한 점, 참고 이미지 등을 적어 주세요"></textarea>
+      </div>
+      <div class="field">
+        <span class="lbl">연락처 <em>(필수)</em></span>
+        <div class="two">
+          <div class="sub"><label class="lbl" for="f-name">성함</label><input class="inp" id="f-name" name="name" type="text" autocomplete="name" required aria-required="true"></div>
+          <div class="sub"><label class="lbl" for="f-tel">휴대폰 번호</label><input class="inp" id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" required aria-required="true"></div>
+        </div>
+      </div>
+      <div class="field consent">
+        <label class="chk"><input type="checkbox" id="f-consent" name="consent" required aria-required="true"><span class="box" aria-hidden="true"></span><span>개인정보 수집·이용에 동의합니다 <em>(필수)</em> <a class="ul" href="privacy.html" target="_blank" rel="noopener">자세히 보기</a></span></label>
+        <p class="hint">성함과 연락처는 상담 안내에만 쓰고, 문의 접수일로부터 1년 뒤 파기해요.</p>
+      </div>
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="actions">
+        <button type="submit" class="btn btn-solid plain" id="f-send">문의 접수하기</button>
+      </div>
+      <p class="f-err" id="f-err" role="alert" hidden></p>
+      <div class="alt-send">
+        <span>사진과 함께 카카오톡으로 보내고 싶다면</span>
+        <a class="btn kk" data-kakao="copy" href="#contact"><span class="k-dot"><svg aria-hidden="true"><use href="#i-kakao"/></svg></span>카카오톡으로 보내기</a>
+        <button type="button" class="btn" id="f-copy">메시지 복사</button>
+      </div>
+      <details class="pv"><summary>보낼 내용 미리보기</summary><pre class="preview" id="f-preview" aria-live="polite"></pre></details>
+      <p class="hint">카카오톡으로 보내기를 누르면 메시지가 복사되고 채널이 열려요. 채팅창에 붙여 넣어 보내 주세요.</p>
+      <div class="f-done" id="f-done" tabindex="-1">
+        <strong>문의가 접수됐어요.</strong>
+        <p>확인 후 남겨 주신 연락처로 연락드릴게요. 공간 사진이 있다면 카카오톡으로 보내 주시면 더 정확하게 안내해 드릴 수 있어요.</p>
+        <div class="actions">
+          <a class="btn btn-solid" data-kakao href="#contact"><span class="k-dot"><svg aria-hidden="true"><use href="#i-kakao"/></svg></span>카카오톡으로 사진 보내기</a>
+          <button type="button" class="btn" id="f-again">새 문의 작성</button>
+        </div>
+      </div>
+    </form>
+  </div>
     <footer class="ft">
     <div class="ft-word">
       <svg class="bp" data-draw viewBox="-2 343 516 77" role="img" aria-label="THE PILOTI"><path class="s" pathLength="1" style="stroke-width:3.4;--t:2.4s" d="M0 348.5H51M25.5 347V416M65.5 347V416M114.5 347V416M64 381.5H116M137.5 347V416M136 348.5H183M136 381.5H178M136 414.5H183M227.5 347V416M226 348.5H254A19.5 19.5 0 0 1 254 387.5H226M291.5 347V416M315.5 347V416M314 414.5H357M432.5 381.5A32 34 0 1 1 368.5 381.5A32 34 0 1 1 432.5 381.5M444 348.5H495M469.5 347V416M510.5 347V416"/></svg>
@@ -471,8 +621,16 @@ textarea.inp{resize:vertical;min-height:74px;line-height:1.45}
     <div class="ft-row">
       <span>© 2026 THE PILOTI</span><span>Interior design &amp; build</span><span>Seoul · Gwangju</span><a href="tel:050713050516">Tel. 0507-1305-0516</a><a href="mailto:thepiloti@naver.com">thepiloti@naver.com</a><a class="ul" href="#top">Back to top ↑</a>
     </div>
+    <p class="ft-biz"><a class="ul" href="residential.html">주거 인테리어</a> · <a class="ul" href="hair-salon.html">미용실 인테리어</a> · <a class="ul" href="cafe-restaurant.html">카페·식당 인테리어</a> · <a class="ul" href="retail.html">매장·상업공간 인테리어</a></p>
+    <p class="ft-biz">THE PILOTI · 대표 윤형구 · 광주 북구 부남길15번길 15 1층 · <a class="ul" href="privacy.html">개인정보처리방침</a></p>
   </footer>
 </section>
+
+<nav class="mbar" id="mbar" aria-label="빠른 상담">
+  <a href="tel:050713050516"><svg aria-hidden="true"><use href="#i-tel"/></svg>전화</a>
+  <a data-kakao href="#contact"><span class="k-dot"><svg aria-hidden="true"><use href="#i-kakao"/></svg></span>카카오톡</a>
+  <a class="go" href="#contact">견적 문의</a>
+</nav>
 
 <a class="fab" id="fab" data-kakao href="#contact" aria-label="카카오톡 상담"><span class="k-dot"><svg aria-hidden="true"><use href="#i-kakao"/></svg></span>카카오톡 상담</a>
 
@@ -983,6 +1141,26 @@ function onScroll(){
 }
 new IntersectionObserver(es => { inContact = es[0].isIntersecting; onScroll(); }, { threshold: .08 }).observe(contact);
 addEventListener('scroll', onScroll, { passive: true }); onScroll();
+/* =========================================================
+   CONVERSION HOOKS & QUICK-CONTACT BAR
+   logEvent() pushes to window.dataLayer and calls window.pilotiTrack(name)
+   if it exists, so an analytics / Naver ad conversion snippet can plug in later.
+   ========================================================= */
+function logEvent(name){
+  try { (window.dataLayer = window.dataLayer || []).push({ event: name }); if (typeof window.pilotiTrack === 'function') window.pilotiTrack(name); } catch (_) {}
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('a'); if (!a) return;
+  const h = a.getAttribute('href') || '';
+  if (a.hasAttribute('data-kakao')) logEvent('kakao_click');
+  else if (h.startsWith('tel:')) logEvent('tel_click');
+});
+const mbar = $('#mbar');
+if (mbar) {
+  document.addEventListener('focusin', e => { if (e.target.matches('input,textarea,select')) mbar.classList.add('off'); });
+  document.addEventListener('focusout', () => mbar.classList.remove('off'));
+}
+
 })();
 
 </script>
