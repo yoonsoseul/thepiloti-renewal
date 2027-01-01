@@ -532,16 +532,16 @@ html:not(.js) .ssr li{margin:0 0 14px}
   <div class="cap-row">
     <span>Fig. 01 — Section A–A′, a building lifted on pilotis</span>
     <span id="hero-hint">Move across the drawing to turn the sun · Click the building</span>
-    <a class="ul" href="#work">Selected work ↓</a>
+    <a class="ul" href="#work">Recent work ↓</a>
   </div>
 </section>
 
 <section class="work" id="work" aria-labelledby="work-h">
   <div class="w-head">
-    <h2 class="sec-title" id="work-h">Selected Work</h2>
+    <h2 class="sec-title" id="work-h">Recent Work</h2>
     <a class="w-all ul" href="work.html">All projects<sup id="w-all-n"></sup> →</a>
   </div>
-  <div class="w-view" id="w-view" tabindex="0" role="region" aria-label="Selected projects — scroll sideways"><div class="w-track" id="track"><div class="ssr"><ul><li><a href="work.html#yeomchang-apartment">염창동 아파트</a> — Apartment · Yeomchang-dong, Seoul · 2026. A Seoul apartment in warm whites, with sunlit rooms and a calm, built-in kitchen</li><li><a href="work.html#urban-brook">어반브룩</a> — Small wedding venue · Imam-dong, Gwangju · 2024. Arched windows, timber trusses and greenery for small weddings</li><li><a href="work.html#early-dawn">Early Dawn</a> — Select shop · Gwangsan-gu, Gwangju · 2023. Steel frames, concrete and moss for a contemporary select shop</li><li><a href="work.html#bagel-bazel">베이즐베이글</a> — Bagel café · Dong-gu, Gwangju · 2023. Green banquettes, dark timber windows and old plaster for a bagel café</li><li><a href="work.html#dear-hair">디어헤어살롱</a> — Hair salon · Nam-gu, Gwangju · 2023. Light frames floating over a pale salon, with niches of warm light along the walls</li><li><a href="work.html#dream-clinic">드림마취통증의학과</a> — Clinic · 2023. A red-brick clinic building with calm, plaster-white rooms inside</li><li><a href="work.html#gokseong-house">곡성 주택</a> — House · Gokseong · 2022. A single-storey house below the hills of Gokseong, refitted in timber and soft white</li><li><a href="work.html#teresa">Teresa</a> — Bar · Dongmyeong-dong, Gwangju · 2022. Dark timber, a coffered ceiling and pools of lamplight for a bar in Dongmyeong-dong</li></ul></div></div></div>
+  <div class="w-view" id="w-view" tabindex="0" role="region" aria-label="Recent projects — scroll sideways"><div class="w-track" id="track"><div class="ssr"><ul><li><a href="work.html#guri-topyeong">구리 토평주공아파트</a> — Apartment · Topyeong-dong, Guri · 2026. A Guri apartment in cream and beige, with a soft-lit kitchen and a quiet, tiled bath</li><li><a href="work.html#unam-forena-b">운암 자이포레나 B</a> — Apartment · Unam-dong, Gwangju · 2026. Cove-lit ceilings, a curtained TV wall and an island kitchen in pale, stone-toned finishes</li><li><a href="work.html#koinu">Koinu Puppy School</a> — Puppy kindergarten · Munheung-dong, Gwangju · 2024. Walnut panelling, school-house lamps and low steps for a puppy kindergarten</li><li><a href="work.html#urban-brook">어반브룩</a> — Small wedding venue · Imam-dong, Gwangju · 2024. Arched windows, timber trusses and greenery for small weddings</li><li><a href="work.html#bonito">Bonito Aesthetic</a> — Aesthetic salon · Chipyeong-dong, Gwangju · 2024. Soft curves and black joinery for a quiet aesthetic salon</li><li><a href="work.html#bagel-bazel">베이즐베이글</a> — Bagel café · Dong-gu, Gwangju · 2023. Green banquettes, dark timber windows and old plaster for a bagel café</li><li><a href="work.html#yookjihyang">육지향</a> — Restaurant · Ungcheon, Yeosu · 2023. Red brick, leather banquettes and warm sconces for a dry-aged pork restaurant</li><li><a href="work.html#dear-hair">디어헤어살롱</a> — Hair salon · Nam-gu, Gwangju · 2023. Light frames floating over a pale salon, with niches of warm light along the walls</li></ul></div></div></div>
   <div class="w-foot"><div class="w-arr"><button type="button" id="w-prev" aria-label="Previous projects">←</button><button type="button" id="w-next" aria-label="Next projects">→</button></div><span id="w-count" aria-hidden="true"></span><div class="w-bar" aria-hidden="true"><i id="w-prog"></i></div></div>
 </section>
 
@@ -781,7 +781,7 @@ const PROJECTS = [
   {"no": "002", "slug": "essential-house", "title": "The Essential House", "cat": "Food & Drink", "type": "Café & wine shop", "year": 2022, "loc": "Dong-gu, Gwangju", "ar": 1.5, "photos": [1, 2, 3, 4, 5, 6, 7], "head": "A tiled-roof house turned into a place for coffee, brunch and natural wine", "desc": "Behind the tiled-roof frontage, dark wine shelving and a counter with DJ decks sit beside a pale, sunlit dining room.", "pt": 4, "ls": 1},
   {"no": "001", "slug": "omot", "title": "OMOT", "cat": "Food & Drink", "type": "Café", "year": 2021, "ar": 1.5, "photos": [1, 2, 3, 4, 5, 6], "head": "Walnut, cream plaster and glazed timber partitions for OMOT, a café with its own business room", "desc": "A long, bright café arranged as a sequence of rooms: an open counter, walnut banquettes along the windows and a glazed business room for quieter meetings.", "pt": 6, "ls": 1}
 ];
-const SELECTED = ['yeomchang-apartment', 'urban-brook', 'early-dawn', 'bagel-bazel', 'dear-hair', 'dream-clinic', 'gokseong-house', 'teresa'];
+const SELECTED = ['guri-topyeong', 'unam-forena-b', 'koinu', 'urban-brook', 'bonito', 'bagel-bazel', 'yookjihyang', 'dear-hair'];
 const PYEONG = 3.3058; // 1 pyeong = 3.3058 m²
 const CATS = ['Residential', 'Beauty & Wellness', 'Food & Drink', 'Retail & Venues'];
 
@@ -969,12 +969,14 @@ if (HOME) {
     { h: .52, al: 'top',    gap: 6 },
     { h: .74, al: 'bottom', gap: 3 },
   ];
-  const picked = SELECTED.map(s => PROJECTS.find(p => p.slug === s)).filter(Boolean);
+  /* newest 2 projects of each field, newest first (updates itself when projects are added) */
+  const FIELDS = ['Residential', 'Retail & Venues', 'Beauty & Wellness', 'Food & Drink'];
+  const picked = FIELDS.flatMap(c => PROJECTS.filter(p => p.cat === c).slice(0, 2)).sort((a, b) => Number(b.no) - Number(a.no));
   const list = picked.length ? picked : PROJECTS.slice(0, 8);
   ctx = list;
   $('#w-all-n').textContent = PROJECTS.length;
   const ys = PROJECTS.map(p => p.year), lo = Math.min(...ys), hi = Math.max(...ys);
-  let html = `<div class="w-blk w-intro"><p class="w-lbl">Selected projects, ${lo}–${hi}</p><p class="w-lede">${list.length} of our ${PROJECTS.length} projects: homes, salons, cafés, restaurants, shops and clinics across Seoul and Gwangju.</p><p class="w-lbl">Drag sideways or use the arrows</p></div>`;
+  let html = `<div class="w-blk w-intro"><p class="w-lbl">Recent projects, ${Math.min(...list.map(p => p.year))}–${Math.max(...list.map(p => p.year))}</p><p class="w-lede">${list.length} of our ${PROJECTS.length} projects: homes, salons, cafés, restaurants, shops and clinics across Seoul and Gwangju.</p><p class="w-lbl">Drag sideways or use the arrows</p></div>`;
   list.forEach((p, i) => {
     const vi = i % V.length, v = V[vi];
     const ar = v.portrait ? .78 : clamp(p.ar, .75, 1.75);
